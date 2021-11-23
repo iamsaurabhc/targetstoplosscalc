@@ -6,6 +6,8 @@ from wtforms.fields.choices import SelectField
 from wtforms.validators import DataRequired
 
 
+import utils.transport
+import utils.session
 app = Flask(__name__, template_folder='.')
 
 # Flask-WTF requires an encryption key - the string can be anything
